@@ -1,18 +1,14 @@
-# React + Vite
+Requirements
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Star rating widget.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Build a Product Filter component with the following functionality:
+1. Create a product array containing at least 8 products.
+2. Each product must have:
+   - id
+   - name
+   - price
+   - category
+3. Add a search input to filter products by name.
+4. Add a category dropdown to filter products by category.
+5. Use useMemo to calculate the filtered product list.
+6. Add a counter with an Increment button.
+7. Incrementing the counter should not cause the filtering calculation to execute again if the search and category dependencies haven't changed.sss
