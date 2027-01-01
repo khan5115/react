@@ -7,10 +7,18 @@ const Accordion = (props) => {
   const accordionClickHandler = (index) => {
     setShowAccordion(prev => prev === index ? null : index);
   }
+  const [searchItem, setSearchItem] = useState("");
+  const filteredAccordion = accordionLists.filter(accordion => accordion.title.toLowerCase().includes(searchItem))
   return (
+    <>
+    <div className="search">
+      <input type="text" placeholder="Type to search..." 
+      onChange={(e) => setSearchItem(e.target.value)} value={searchItem}
+      />
+    </div>
     <div className="accordionLists">
       {
-        accordionLists.length > 0 && accordionLists.map((accordion, i) => {
+        filteredAccordion.length > 0 ? filteredAccordion.map((accordion, i) => {
           return (
             <div className="accordion" key={i+1}>
               <div className="title" onClick={() => accordionClickHandler(i)}>
@@ -21,9 +29,10 @@ const Accordion = (props) => {
               </div>
             </div>
           )
-        })
+        }): "No record found"
       }
     </div>
+    </>
   )
 }
 export default Accordion;
