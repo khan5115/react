@@ -1,0 +1,14 @@
+.banner-container {
+  width: 100%;
+  margin: 20px auto;
+}
+.banner-container .banner-item .image img {
+  width: 100%;
+  height: 350px;
+}
+.bullet {
+  margin-right: 5px;
+}
+.bullet a {
+  text-decoration: none;
+}
